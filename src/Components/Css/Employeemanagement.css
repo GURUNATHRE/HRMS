@@ -1,0 +1,55 @@
+.admin-performancemanagement{
+    border: 2px solid;
+    width: 950px;
+    height: 430px;
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+
+}
+.admin-performancemanagement1{
+    padding-left: 282px;
+    margin-top: -470px;
+
+}
+.empmanagementh1{
+    font-family: sans-serif;
+    font-size: 15px;
+    padding-left: 30px;
+    padding-top: 15px;
+}
+.emexportbtn{
+    font-family:sans-serif;
+    font-size: 10px;
+    padding: 6px 15px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    background-color: #3F861E;
+}
+.emexportbtn1{
+    padding-left: 850px;
+    margin-top: -31px;
+}
+.admin-emtable{
+    width:95%;
+    border-collapse: collapse;
+    padding: 20px;
+    margin-left: 15px;
+    background-color:#E3EDF9;
+    font-family: sans-serif;
+    font-size: 13px;
+    margin-top: 10px;
+}
+.admin-emheader{
+    padding:10px
+}
+.admin-emdata{
+     padding: 7px;
+    /* border: 1px solid black; */
+    padding-left: 25px;
+    background-color: #FFFFFF;
+    color: black;
+    font-family: sans-serif;
+    font-size: 12px;
+}

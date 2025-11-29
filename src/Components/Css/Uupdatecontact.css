@@ -1,0 +1,216 @@
+.user-cd{
+    border: 1px solid;
+    width: 750px;
+    height: 400px;
+    background-color: white;
+    border-radius: 7px;
+    border: none;
+}
+.user-cd1{
+    padding-left: 423px;
+    margin-top: -380px;
+}
+.user-contactdid{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+
+}
+.user-contactdid1{
+    font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 90px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+
+}
+.user-contactdid1:hover{
+    border: 2px solid  #253D90;
+}
+.user-contactdid2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.user-contactdid3{
+    padding-top: 25px;
+}
+.user-contactdphno{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 190px;
+}
+.user-contactdphno1{
+    font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 200px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-contactdphno1:hover{
+    border: 2px solid  #253D90;
+}
+.user-contactdphno2{
+    padding-top: 5px;
+    padding-left: 190px;
+}
+.user-contactdphno3{
+    margin-top: -50px;
+}
+.user-contactdphnu{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 490px;
+
+}
+.user-contactdphnu1{
+    font-size: 12px;
+    background: #E3EDF9;
+    border: none;
+    width: 200px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-contactdphnu1:hover{
+    border: 2px solid  #253D90;
+}
+.user-contactdphnu2{
+    padding-top: 5px;
+    padding-left: 490px;
+
+}
+.user-contactdphnu3{
+    margin-top: -50px;
+}
+.user-contactdemail{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+
+}
+.user-contactdemail1{
+    font-size: 12px;
+    background:#E3EDF9;
+    width: 660px;
+    height: 40px;
+    border: none;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-contactdemail1:hover{
+    border: 2px solid  #253D90;
+}
+.user-contactdemail2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.user-contactdemail3{
+    padding-top: 15px;
+
+}
+.user-contactdsor{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+}
+.user-contactdsor1{
+    font-size: 12px;
+    background: #E3EDF9;
+    border: none;
+    width: 250px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-contactdsor1:hover{
+    border: 2px solid  #253D90;
+}
+.user-contactdsor2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.user-contactdsor3{
+    padding-top: 15px;
+}
+.user-contactdcity{
+     font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+
+}
+.user-contactdcity1{
+    font-size: 12px;
+    background: #E3EDF9;
+    border: none;
+    width: 250px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+
+}
+.user-contactdcity1:hover{
+    border: 2px solid  #253D90;
+}
+.user-contactdcity2{
+    padding-top: 5px;
+    padding-left: 30px;
+
+}
+.user-contactdcity3{
+    padding-left: 410px;
+    margin-top: -50px;
+
+}
+.user-contactdresd{
+     font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+
+}
+.user-contactdresd1{
+     font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 660px;
+    height: 50px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+
+}
+.user-contactdresd1:hover{
+    border: 2px solid  #253D90;
+}
+.user-contactdresd2{
+
+     padding-top: 5px;
+    padding-left: 30px;
+}
+.user-contactdresd3{
+    padding-top: 15px;
+
+}
+.user-cdupdatebtn{
+    padding:12px 100px;
+    background-color: #3F861E;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.user-cdupdatebtn1{
+    padding-left: 29px;
+    padding-top: 20px;
+
+}

@@ -1,0 +1,67 @@
+.admin-targetspm1{
+    width: 900px;
+    background-color: white;   
+    height: 380px;
+    border: 1px solid;
+    border: none;
+    border-radius: 7px;
+}
+.admin-targetspm{
+    padding-left: 275px;
+    /* padding-top: 10px; */
+}
+.header-manage1{
+    font-size: 15px;
+    font-family: sans-serif;
+    padding-left: 25px;
+    padding-top: 15px;
+}
+.exportbtnpm{
+    padding:9px 25px;
+    background-color: #3F861E;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-family: sans-serif;
+    font-size: 9px;
+    font-weight: bold;
+}
+.exportbtnpm1{
+    padding-left:780px;
+    margin-top:-31px;
+}
+.admin-pm-targetstable{
+    width:95%;
+    border-collapse: collapse;
+    padding: 20px;
+    margin-left: 20px;
+    margin-top: 15px;
+    text-align: left;
+}
+.admin-pm-targetheader{
+    background-color:#E3EDF9;
+    color: black;
+}
+.admin-pm-targetth{
+    padding: 9px;
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 18px;
+}
+.admin-pm-targettd{
+    padding: 7px;
+    /* border: 1px solid black; */
+    padding-left: 20px;
+    background-color: #FFFFFF;
+    color: black;
+    font-family: sans-serif;
+    font-size: 12px;
+}
+.admin-pm-targetsdd{
+    padding: 4px 8px;
+    font-size: 10px;
+    color: white;
+    background-color: #253D90;
+    border: none;
+    border-radius: 6px;
+}

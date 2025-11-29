@@ -1,0 +1,123 @@
+.user-pd{
+    border: 1px solid;
+    width: 750px;
+    height: 400px;
+    background-color: white;
+    border-radius: 7px;
+    border: none;
+}
+.user-pd1{
+    padding-left: 423px;
+    margin-top: -380px;
+}
+.user-updateempprofile{
+    width: 80px;
+    height: 80px;
+    background-color: orange;
+    border-radius: 50%;
+}
+.user-updateempprofile1{
+    padding-left: 335px;
+    padding-top: 20px;
+}
+.user-uprofilebtn{
+    padding: 6px 16px;
+    font-family: sans-serif;
+    border: none;
+    border-radius: 7px;
+    background-color: green;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+.user-uprofilebtn1{
+    padding-left: 660px;
+    margin-top: -30px;
+}
+.user-pid{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 30px;
+    margin-top: -10px;
+}
+.user-pid1{
+    padding-left: 50px;
+    font-size: 15px;
+    margin-top: -28px;
+}
+.user-pdate{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 30px;
+}
+.user-pdate1{
+    padding-left: 90px;
+    font-size: 15px;
+    margin-top: -28px;
+}
+.user-pempn{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 336px;
+    margin-top: -33px;
+}
+.user-pempn1{
+    padding-left: 337px;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-top: -11px;
+}
+.user-pdept{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 348px;
+    margin-top: -6px;
+    padding-top: 10px;
+}
+.user-pdept1{
+    padding-left: 340px;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-top: -11px;
+}
+.user-pgender{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 358px;
+    margin-top: -8px;
+    padding-top: 10px;
+}
+.user-pgender1{
+    padding-left: 347px;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-top: -11px;
+}
+.user-pjob{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 253px;
+    margin-top: -8px;
+    padding-top: 20px;
+}
+.user-pjob1{
+    padding-left: 347px;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-top: -11px;
+    padding-left: 195px;
+
+}
+.user-pjcategory{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 442px;
+    margin-top: -68px;
+    padding-top: 20px;
+}
+.user-pjcategory1{
+    padding-left: 393px;
+    margin-top: -11px;
+    font-size: 17px;
+    font-family: sans-serif;
+}

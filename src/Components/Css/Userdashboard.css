@@ -1,0 +1,47 @@
+.user-quick{
+    background-color: #E3EDF9;
+    width: 400px;
+    height: 300px;
+    border-radius: 10px;
+}
+.user-quick1{
+    font-family: sans-serif;
+    font-size: 28px;
+    padding-left: 33px;
+    padding-top: 25px;
+}
+.user-applyforleave{
+    font-family: sans-serif;
+    padding: 12px 80px;
+    background: white;
+    border: none;
+    border-radius: 6px;
+}
+.user-applyforleave:hover{
+    border: 2px solid blue;
+
+}
+.user-applyforleave1{
+    padding-left: 70px;
+
+}
+.user-update{
+    font-family: sans-serif;
+    padding: 12px 84px;
+    background: white;
+    border: none;
+    border-radius: 6px;
+}
+.user-update:hover{
+    border: 2px solid blue;
+}
+.user-update1{
+    padding-left: 70px;
+    padding-top: 40px;
+}
+.user-quick2{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding-top: 120px;
+}

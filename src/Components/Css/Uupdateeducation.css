@@ -1,0 +1,165 @@
+.user-education{
+    border: 1px solid;
+    width: 750px;
+    height: 400px;
+    background-color: white;
+    border-radius: 7px;
+    border: none;
+}
+.user-education1{
+    padding-left: 422px;
+    margin-top: -396px;
+}
+.user-academic{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+    padding-top: 20px;
+
+}
+.user-educationuname{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 32px;
+
+}
+.user-educationuname1{
+    font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 250px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+
+}
+.user-educationuname1:hover{
+    border: 2px solid  #253D90;
+}
+.user-educationuname2{
+    padding-top: 5px;
+    padding-left: 30px;
+
+}
+/* .user-educationuname3{
+
+} */
+
+.user-educationcoursename{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 32px;
+}
+.user-educationcoursename1{
+     font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 278px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-educationcoursename1:hover{
+    border: 2px solid  #253D90;
+}
+.user-educationcoursename2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.user-educationcoursename3{
+    padding-left: 400px;
+    margin-top: -50px;
+}
+.user-educationlocation{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 32px;
+}
+.user-educationlocation1{
+    font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 275px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-educationlocation1:hover{
+    border: 2px solid  #253D90;
+}
+.user-educationlocation2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.user-educationlocation3{
+    padding-top: 15px;
+}
+.user-educationsd{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 32px;
+}
+.user-educationsd1{
+    font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 251px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-educationsd1:hover{
+    border: 2px solid  #253D90;
+}
+.user-educationsd2{
+     padding-top: 5px;
+    padding-left: 30px;
+}
+.user-educationsd3{
+    padding-left: 403px;
+    margin-top: -48px;
+}
+.user-educationed{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 32px;
+
+}
+.user-educationed1{
+    font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 251px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-educationed1:hover{
+    border: 2px solid  #253D90;
+}
+.user-educationed2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.user-educationed3{
+    padding-top: 15px;
+
+}
+.user-educationupdatebtn{
+    padding: 12px 100px;
+    border: none;
+    border-radius: 7px;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: white;
+    background-color: #3F861E;
+}
+.user-educationupdatebtn1{
+    padding-left: 30px;
+    padding-top: 60px;
+}

@@ -1,0 +1,133 @@
+.adminemubtn{
+    width: 350px;
+    height: 405px;
+    background: white;
+    border: none;
+    border-radius: 5px;
+}
+.adminemubtn{
+    margin-left: 251px;
+    margin-top: -450px;
+}
+.adminupdate-personal{
+    font-size: 11px;
+    padding: 12px 110px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.adminupdate-personal:hover{
+    background-color: #FFC20E;
+}
+.adminupdate-personal1{
+    padding-left: 26px;
+    padding-top: 21px;
+}
+.adminupdate-contact{
+    font-size: 11px;
+    padding: 12px 113px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.adminupdate-contact:hover{
+    background-color: #FFC20E;
+}
+
+.adminupdate-contact1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.adminupdate-next{
+    font-size: 11px;
+    padding: 12px 106px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.adminupdate-next:hover{
+    background-color: #FFC20E;
+}
+.adminupdate-next1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.adminupdate-education{
+    font-size: 11px;
+    padding: 12px 91px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.adminupdate-education:hover{
+    background-color: #FFC20E;
+}
+.adminupdate-education1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.adminupdate-guarantor{
+    font-size: 11px;
+    padding: 12px 107px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.adminupdate-guarantor:hover{
+     background-color: #FFC20E;
+}
+.adminupdate-guarantor1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.adminupdate-family{
+    font-size: 11px;
+    padding: 12px 116px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.adminupdate-family:hover{
+    background-color: #FFC20E;
+}
+.adminupdate-family1{
+    padding-left: 26px;
+    padding-top: 10px;
+
+}
+.adminupdate-job{
+    font-size: 11px;
+    padding: 12px 124px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.adminupdate-job:hover{
+    background-color: #FFC20E;
+}
+.adminupdate-job1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.adminupdate-financial{
+    font-size: 11px;
+    padding: 12px 111px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.adminupdate-financial:hover{
+    background-color: #FFC20E;
+}
+.adminupdate-financial1{
+    padding-left: 26px;
+    padding-top: 10px;
+}

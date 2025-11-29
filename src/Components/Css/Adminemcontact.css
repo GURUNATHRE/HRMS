@@ -1,0 +1,208 @@
+.admin-emcontact{
+    border: 1px solid;
+    width: 600px;
+    height: 400px;
+    background-color: white;
+    border-radius: 7px;
+    border: none;
+}
+.admin-emcontact1{
+    padding-left: 390px;
+    margin-top: -380px;
+}
+.adminem-contactid{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+}
+.adminem-contactid1{
+    font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 40px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.adminem-contactid1:hover{
+    border: 2px solid  #253D90;
+}
+.adminem-contactid2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.adminem-contactid3{
+    padding-top: 25px;
+}
+.adminem-contactphno{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 150px;
+}
+.adminem-contactphno1{
+    font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 150px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.adminem-contactphno1:hover{
+    border: 2px solid  #253D90;
+}
+.adminem-contactphno2{
+    padding-top: 5px;
+    padding-left: 150px;
+}
+.adminem-contactphno3{
+    margin-top: -50px;
+}
+.adminem-contactphnu{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 400px;
+}
+.adminem-contactphnu1{
+    font-size: 12px;
+    background: #E3EDF9;
+    border: none;
+    width: 150px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.adminem-contactphnu1:hover{
+    border: 2px solid  #253D90;
+}
+.adminem-contactphnu2{
+     padding-top: 5px;
+    padding-left: 400px;
+}
+.adminem-contactphnu3{
+    margin-top: -50px;
+}
+.adminem-contactemail{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+
+}
+.adminem-contactemail1{
+    font-size: 12px;
+    background:#E3EDF9;
+    width: 520px;
+    height: 40px;
+    border: none;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.adminem-contactemail1:hover{
+    border: 2px solid  #253D90;
+}
+.adminem-contactemail2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.adminem-contactemail3{
+    padding-top: 15px;
+}
+.adminem-contactsor{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+
+}
+.adminem-contactsor1{
+    font-size: 12px;
+    background: #E3EDF9;
+    border: none;
+    width: 200px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.adminem-contactsor1:hover{
+    border: 2px solid  #253D90;
+}
+.adminem-contactsor2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.adminem-contactsor3{
+    padding-top: 15px;
+}
+.adminem-contactcity{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+
+}
+.adminem-contactcity1{
+    font-size: 12px;
+    background: #E3EDF9;
+    border: none;
+    width: 200px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+
+}
+.adminem-contactcity1:hover{
+    border: 2px solid  #253D90;
+}
+.adminem-contactcity2{
+    padding-top: 5px;
+    padding-left: 30px;
+
+}
+.adminem-contactcity3{
+   padding-left: 320px;
+   margin-top: -50px;
+
+}
+.adminem-contactresd{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 30px;
+
+}
+.adminem-contactresd1{
+    font-size: 12px;
+    background:#E3EDF9;
+    border: none;
+    width: 520px;
+    height: 50px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.adminem-contactresd1:hover{
+    border: 2px solid  #253D90;
+}
+.adminem-contactresd2{
+    padding-top: 5px;
+    padding-left: 30px;
+}
+.adminem-contactresd3{
+    padding-top: 15px;
+}
+.admin-emupdatebtn{
+    padding:10px 70px;
+    background-color: #3F861E;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.admin-emupdatebtn1{
+    padding-left: 29px;
+    padding-top: 20px;
+}

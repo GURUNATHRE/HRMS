@@ -1,0 +1,385 @@
+.usernav{
+    height: 60px;
+    width: 1273px;
+    background: white;
+}
+.appkrishlogo{
+    width: 100px;
+    padding-left: 40px;
+    height: 43px;
+    padding-top: 8px;
+}
+.navlinks{
+    padding-left: 300px;
+    margin-top: -44px;
+
+}
+ul li{
+    float: left;
+    list-style-type: none;
+    font-family: sans-serif;
+}
+.requests{
+    padding-left: 55px;
+    color:black;
+    text-decoration-line: none;
+}
+.dboard{
+    color:black;
+    text-decoration-line: none;
+}
+.payroll{
+    padding-left:55px;
+    color:black;
+    text-decoration-line: none;
+}
+.company{
+    padding-left: 55px;
+    color:black;
+    text-decoration-line: none;
+}
+.extras{
+    padding-left: 55px;
+    color:black;
+    text-decoration-line: none;
+}
+.userbell{
+    background-color: #253D90;
+    border-radius: 50%;
+    color: white;
+    width: 16px;
+    height: 15px;
+    padding: 7px 7px;
+}
+.userenvelope{
+    background-color:green;
+    border-radius: 50%;
+    color: white;
+    width: 16px;
+    height: 15px;
+    padding: 7px 7px;
+}
+.userdp1{
+    width: 30px;
+    height: 29px;
+    border-radius: 50%;
+    background-color: rgba(255, 192, 0, 0.933);
+}
+.usericon3{
+    display: flex;
+    margin-top: -52px;
+    padding-left: 200px;
+    column-gap: 21px;
+}
+.userbg{
+    background-color: #E3EDF9;
+    width: 1272px;
+    height: 516px;
+}
+.userbg3{
+    width:800px;
+    height: 470px;
+    background-color: white;
+}
+.userbg33{
+    padding-left: 222px;
+    padding-top: 15px;
+}
+.fabo2{
+    font-size: 19px;
+    padding-top: 16px;
+    padding-left: 310px;
+}
+.leaveapplication2{
+    font-family: sans-serif;
+    padding-left: 10px;
+    font-size: 19px;
+}
+.user-fillthe2{
+    color: darkorange;
+    font-weight: bold;
+}
+.user-fillthetwo{
+    font-family: sans-serif;
+    font-size: 13px;
+    padding-left: 245px;
+}
+.user-sickleaveid{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 60px;
+}
+.user-sickleaveid1{
+    font-size: 12px;
+    background: aliceblue;
+    border: none;
+    width: 150px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-sickleaveid1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickleaveid2{
+    padding-left: 60px;
+    padding-top: 5px;
+}
+.user-sickleavetype3{
+    margin-top: -50px;
+}
+.user-sickleavename{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 303px;
+}
+.user-sickleavename1{
+     font-size: 12px;
+    background: aliceblue;
+    border: none;
+    width: 150px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-sickleavename1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickleavename2{
+    padding-left: 300px;
+    padding-top: 5px;
+}
+.user-sickleavename3{
+    margin-top: -50px;
+}
+.user-sickleavetype{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 570px;
+
+}
+.user-sickleavetype1{
+    font-size: 12px;
+    background: aliceblue;
+    border: none;
+    width: 150px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-sickleavetype1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickleavetype2{
+    padding-left: 568px;
+    padding-top: 5px;
+}
+.user-sickleavetype3{
+    margin-top: -50px;
+}
+.user-sickstartdate{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 55px;
+}
+.user-sickstartdate1{
+    background: aliceblue;
+    border: none;
+    height: 25px;
+    width: 300px;
+    border-radius: 7px;
+    font-size: 12px; 
+}
+.user-sickstartdate1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickstartdate2{
+    padding-top: 3px;
+    padding-left: 55px;
+}
+.user-sickstartdate3{
+    padding-top: 5px;
+}
+.user-sickenddate{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 55px;
+
+}
+.user-sickenddate1{
+    background: aliceblue;
+    border: none;
+    height: 25px;
+    width: 300px;
+    border-radius: 7px;
+    font-size: 12px; 
+}
+.user-sickenddate1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickenddate2{
+    padding-top: 3px;
+    padding-left: 55px;
+}
+.user-sickenddate3{
+    padding-left: 389px;
+    margin-top: -46px;
+}
+.user-sickduration{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 55px;
+}
+.user-sickduration1{
+    background: aliceblue;
+    border: none;
+    height: 25px;
+    width: 300px;
+    border-radius: 7px;
+    font-size: 12px; 
+}
+.user-sickduration1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickduration2{
+    padding-top: 3px;
+    padding-left: 55px;
+}
+.user-sickduration3{
+    padding-top: 5px;
+}
+.user-sickresumption{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 55px;
+
+}
+.user-sickresumption1{
+    background: aliceblue;
+    border: none;
+    height: 25px;
+    width: 300px;
+    border-radius: 7px;
+    font-size: 12px;  
+}
+.user-sickresumption1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickresumption2{
+    padding-top: 3px;
+    padding-left: 55px;
+}
+.user-sickresumption3{
+    padding-left: 389px;
+    margin-top: -46px;
+}
+.user-sickreason{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 55px;
+}
+.user-sickreason1{
+    font-size: 12px;
+    background: aliceblue;
+    border: none;
+    width: 665px;
+    height: 40px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-sickreason1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickreason2{
+    padding-left: 53px;
+    padding-top: 5px;
+}
+.user-sickreason3{
+    padding-top: 3px;
+}
+.user-sickattach{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 55px;
+}
+.user-sickattach1{
+    background: aliceblue;
+    font-size: 12px;
+    width: 690px;
+    border-radius: 6px;
+}
+.user-sickattach1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickattach2{
+    padding-left: 53px;
+    padding-top: 4px;
+}
+.user-sickattach3{
+    padding-top: 3px;
+}
+.user-sickrelief{
+    font-family: sans-serif;
+    font-size: 12px;
+    padding-left: 55px;
+}
+.user-sickrelief1{
+    font-size: 12px;
+    background: aliceblue;
+    border: none;
+    width: 690px;
+    height: 25px;
+    border-radius: 7px;
+    font-family: sans-serif;
+    padding-left: 25px;
+}
+.user-sickrelief1:hover{
+    border: 2px solid  #253D90;
+}
+.user-sickrelief2{
+    padding-left: 53px;
+    padding-top: 4px;
+}
+.user-sickrelief3{
+    padding-top: 6px;
+}
+.user-sicksubmit{
+    font-family: sans-serif;
+    font-size: 12px;
+    background-color: #3F861E;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 9px 125px;
+    border: none;
+}
+.user-sicksubmit:hover{
+    border: 2px solid  #253D90;
+}
+.user-sicksubmit1{
+    padding-left: 55px;
+    padding-top: 12px;
+}
+.user-sickreset{
+    font-family: sans-serif;
+    font-size: 12px;
+    background-color: white;
+    color: red;
+    border: none;
+    border-radius: 2px;
+    padding: 9px 125px;
+    border: none;
+    border: 2px solid red;
+    border-radius: 7px;
+}
+/* .user-sickreset:hover{
+    border: 2px solid  #253D90;
+} */
+.user-sickreset1{
+    padding-left: 453px;
+    margin-top: -33px;
+}

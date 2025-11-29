@@ -1,0 +1,46 @@
+.admin-edit-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.admin-edit-form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 800px;
+  width: 90%;
+  font-family: sans-serif;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.admin-edit-form h5 {
+  text-align: center;
+  color: #FFC20E;
+  font-size: 24px;
+  margin-bottom: 2rem;
+}
+
+.admin-edit-form label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.admin-edit-form input,
+.admin-edit-form select {
+  font-size: 14px;
+  padding: 8px 12px;
+  background: aliceblue;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+}
+

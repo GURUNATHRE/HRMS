@@ -1,0 +1,230 @@
+.usernav{
+    height: 60px;
+    width: 1273px;
+    background: white;
+}
+.appkrishlogo{
+    width: 100px;
+    padding-left: 40px;
+    height: 43px;
+    padding-top: 8px;
+}
+.navlinks{
+    padding-left: 300px;
+    margin-top: -44px;
+
+}
+ul li{
+    float: left;
+    list-style-type: none;
+    font-family: sans-serif;
+}
+.requests{
+    padding-left: 55px;
+    color:black;
+    text-decoration-line: none;
+}
+.dboard{
+    color:black;
+    text-decoration-line: none;
+}
+.payroll{
+    padding-left:55px;
+    color:black;
+    text-decoration-line: none;
+}
+.company{
+    padding-left: 55px;
+    color:black;
+    text-decoration-line: none;
+}
+.extras{
+    padding-left: 55px;
+    color:black;
+    text-decoration-line: none;
+}
+.userbell{
+    background-color: #253D90;
+    border-radius: 50%;
+    color: white;
+    width: 16px;
+    height: 15px;
+    padding: 7px 7px;
+}
+.userenvelope{
+    background-color:green;
+    border-radius: 50%;
+    color: white;
+    width: 16px;
+    height: 15px;
+    padding: 7px 7px;
+}
+.userdp1{
+    width: 30px;
+    height: 29px;
+    border-radius: 50%;
+    background-color: rgba(255, 192, 0, 0.933);
+}
+.usericon3{
+    display: flex;
+    margin-top: -52px;
+    padding-left: 200px;
+    column-gap: 21px;
+}
+.userbg{
+    background-color: #E3EDF9;
+    width: 1283px;
+    height: 517px;
+    margin-left: -10px;
+    margin-top: 12px;
+}
+.userupdatedash{
+    width: 1170px;
+    height: 40px;
+    background: white;
+    border-radius: 3px;
+    margin-left: 53px;
+}
+.userupdatedash1{
+    padding-top: 13px;
+    padding-left: 25px;
+    font-family: sans-serif;
+    font-size: small;
+}
+.userupdatedash2{
+    padding-top: 15px;
+}
+.userupdatebtn{
+    width: 350px;
+    height: 405px;
+    background: white;
+    border: none;
+    border-radius: 5px;
+}
+.userupdatebtn1{
+    padding-left: 51px;
+    padding-top: 15px;
+}
+.userupdate-personal{
+    font-size: 11px;
+    padding: 12px 110px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.userupdate-personal:hover{
+    background-color: #FFC20E;
+}
+.userupdate-personal1{
+    padding-left: 26px;
+    padding-top: 21px;
+}
+.userupdate-contact{
+    font-size: 11px;
+    padding: 12px 113px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.userupdate-contact:hover{
+    background-color: #FFC20E;
+}
+
+.userupdate-contact1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.userupdate-next{
+    font-size: 11px;
+    padding: 12px 106px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.userupdate-next:hover{
+    background-color: #FFC20E;
+}
+.userupdate-next1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.userupdate-education{
+    font-size: 11px;
+    padding: 12px 91px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.userupdate-education:hover{
+    background-color: #FFC20E;
+}
+.userupdate-education1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.userupdate-guarantor{
+    font-size: 11px;
+    padding: 12px 107px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.userupdate-guarantor:hover{
+     background-color: #FFC20E;
+}
+.userupdate-guarantor1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.userupdate-family{
+    font-size: 11px;
+    padding: 12px 116px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.userupdate-family:hover{
+    background-color: #FFC20E;
+}
+.userupdate-family1{
+    padding-left: 26px;
+    padding-top: 10px;
+
+}
+.userupdate-job{
+    font-size: 11px;
+    padding: 12px 124px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.userupdate-job:hover{
+    background-color: #FFC20E;
+}
+.userupdate-job1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+.userupdate-financial{
+    font-size: 11px;
+    padding: 12px 111px;
+    border: none;
+    background-color:#E3EDF9;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.userupdate-financial:hover{
+    background-color: #FFC20E;
+}
+.userupdate-financial1{
+    padding-left: 26px;
+    padding-top: 10px;
+}
+

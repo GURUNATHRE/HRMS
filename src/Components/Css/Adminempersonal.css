@@ -1,0 +1,125 @@
+.admin-empersonal{
+    border: 1px solid;
+    width: 600px;
+    height: 400px;
+    background-color: white;
+    border-radius: 7px;
+    border: none;
+
+}
+.admin-empersonal1{
+    padding-left: 390px;
+    margin-top: -380px;
+}
+.admin-empprofile{
+    width: 80px;
+    height: 80px;
+    background-color: orange;
+    border-radius: 50%;
+}
+.admin-empprofile1{
+    padding-top: 20px;
+    padding-left: 260px;
+
+}
+.admin-empeditbtn{
+    padding: 6px 16px;
+    font-family: sans-serif;
+    border: none;
+    border-radius: 7px;
+    background-color: green;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+.admin-empeditbtn1{
+    padding-left: 520px;
+    margin-top: -20px;
+}
+.admin-empid{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 30px;
+    margin-top: -16px;  
+}
+.admin-empid1{
+    padding-left: 50px;
+    font-size: 15px;
+    margin-top: -28px;
+}
+.admin-empdate{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 30px;
+    margin-top: -13px;
+}
+.admin-empdate1{
+    padding-left: 90px;
+    font-size: 15px;
+    margin-top: -28px;
+
+}
+.admin-empname{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 260px;
+    margin-top: -33px;
+}
+.admin-empname1{
+    padding-left: 260px;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-top: -11px;
+}
+.admin-empdept{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left:270px;
+    margin-top: -6px;
+    padding-top: 10px;
+}
+.admin-empdept1{
+    padding-left:270px;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-top: -11px;
+}
+.admin-empgender{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 280px;
+    margin-top: -8px;
+    padding-top: 10px;
+}
+.admin-empgender1{
+    padding-left: 280px;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-top: -11px;
+}
+.admin-empjob{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 180px;
+    margin-top: -8px;
+    padding-top: 20px;
+}
+.admin-empjob1{
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-top: -11px;
+    padding-left: 125px;
+}
+.admin-empcategory{
+    font-size: 12px;
+    font-weight: lighter;
+    padding-left: 350px;
+    margin-top: -68px;
+    padding-top: 20px;
+}
+.admin-empcategory1{
+    padding-left:320px;
+    margin-top: -11px;
+    font-size: 17px;
+    font-family: sans-serif;
+}

@@ -1,0 +1,148 @@
+.bgimg {
+    background-image: url("../../assets/african.png");
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.img1 {
+    background-color: rgb(22 18 119 / 84%); 
+    width: 100%;
+    height: 100%;
+    position: absolute; 
+    top: 0;
+    left: 0;
+    /* z-index: 1; */
+}
+
+.bgimg2 {
+    /* z-index: 2; */
+    position: relative;
+    width: 140px;
+    padding: 40px;
+    color: white;
+    text-align: center;
+    padding-left: 20px;
+    padding-top: 35px;
+}
+
+.bgimg2 input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+.bgimg2 button {
+    width: 100%;
+    padding: 12px;
+    background-color: #f9b400;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.loginh{
+    font-family: sans-serif;
+    font-weight: bolder;
+    color: white;
+    padding-left: 590px;
+    font-size: 28px;
+}
+.logintoacc{
+    font-family: sans-serif;
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: -13px;
+    padding-left: 545px;
+}
+.admin-email{
+    font-family: sans-serif;
+    color: white;
+    FONT-WEIGHT: 600;
+    font-size: 11px;
+    padding-left: 460px;
+}
+.admin-emial1{
+    width: 335px;
+    height: 30px;
+    border: none;
+}
+/* .admin-emial1:hover{
+    border: 3px solid #253D90;
+} */
+.admin-email2{
+    padding-left: 460px;
+    padding-top: 4px;
+}
+.admin-email3{
+    margin-top: -12px;
+}
+.admin-password{
+    font-family: sans-serif;
+    color: white;
+    FONT-WEIGHT: 600;
+    font-size: 11px;
+    padding-left: 460px;
+}
+.admin-password1{
+    width: 335px;
+    height: 30px;
+    border: none;
+}
+.admin-password2{
+    padding-left: 460px;
+    padding-top: 4px;
+}
+.admin-password3{
+    margin-top: -12px;
+    
+}
+.admin-remember{
+    color:white;
+    font-family: sans-serif;
+    font-size: 12px;
+}
+.admin-remember1{
+    padding-left: 486px;
+    margin-top: -25px;
+}
+.admin-remember2{
+    width: 20px;
+    margin-left: 458px;
+    height: 16px;
+}
+.admin-reset{
+    font-weight: bold;
+    color: white;
+    font-size: 14px;
+    padding-left: 685px;
+    font-family: sans-serif;
+}
+.admin-reset1{
+     margin-top: -30px;
+}
+.admin-sign{
+    padding: 10px 150px;
+    font-family: sans-serif;
+    color: black;
+    background-color: #f9b400;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.admin-sign1{
+    padding-left: 460px;
+    margin-top: -16px;
+}

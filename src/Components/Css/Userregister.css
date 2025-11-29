@@ -1,0 +1,298 @@
+
+.user-bgimg{
+    background-image: url("../../assets/boy.png");
+    height: 100vh;
+    width: 450px;
+    background-size: cover;
+   
+}
+.user-bgc{
+    background-color:  rgb(22 18 119 / 84%);
+    height: 100vh;
+    width: 450px;
+
+}
+.user-krislogo{
+    width: 110px;
+    padding-left: 10px;
+    padding-top: 40px;
+}
+.hrmanage{
+    color: white;
+    font-family: system-ui;
+    font-weight: bold;
+    font-size: x-large;
+    padding-left: 34px;
+    padding-top: 40px;
+}  
+.underline{
+    width: 74px;
+    height: 5px;
+    color: white;
+    background-color: white;
+    border-radius: 6px;
+} 
+.line{
+    padding-right: 304px;
+    margin-top: -16px;
+}
+.allemp{
+    color: white;
+    padding-left: 34px;
+    padding-top: 4px;
+    font-family: system-ui;
+    font-size: 15px;
+}
+.resource{
+    color: white;
+    padding-left: 34px;
+    margin-top: -26px;
+    font-family: system-ui;
+    font-size: 15px;
+}
+.learn-more{
+    padding: 10px 25px;
+    font-family: system-ui;
+    font-weight: 500;
+    background-color: orange;
+    border: none;
+    border-radius: 7px;
+    width: 94px;
+
+}
+.our-features{
+    padding: 10px 25px;
+    font-family: system-ui;
+    font-weight: 500;
+    color: white;
+    border-radius: 7px;
+    border: 3px solid white;
+    width: 94px;
+}
+.learn{
+    padding-left: 34px;
+}
+.our{
+    padding-left: 200px;
+    margin-top: -60px;
+}
+.userhalf{  
+    margin-left: 450px;
+    margin-top: -607px;
+    height: 100vh;
+    width: 810px;
+    background-color: white;
+}
+body {
+    overflow: hidden;
+  }
+  
+/* .user1{
+  
+    
+} */
+
+.welcome{
+    color: rgb(22 18 119 / 84%);
+    padding-left: 50px;
+    font-family: system-ui;
+    padding-top: 58px;
+}
+.regyr{
+    color: #969696;
+    padding-left: 56px;
+    margin-top: -15px;
+    font-family: system-ui;
+    font-weight: 400;
+}
+.FirstName{
+    color: rgb(22 18 119 / 84%);
+    font-weight: 600;
+    font-family: system-ui;
+    padding-left: 57px;
+}
+.inputfirst{
+    color:black;
+    width: 300px;
+    height: 25px;
+    border: 2px solid #CBB4B4;
+    border-radius: 5px;
+
+}
+.inputfirst1{
+    padding-left: 56px;
+    padding-top: 6px;
+}
+.LastName{
+    color: rgb(22 18 119 / 84%);
+    font-weight: 600;
+    font-family: system-ui;
+    padding-left: 430px;
+
+}
+.inputlast{
+    color:black;
+    width: 300px;
+    height: 25px;
+    border: 2px solid  #CBB4B4;
+    border-radius: 5px;
+}
+.inputlast1{
+    padding-left: 430px;
+    padding-top: 6px;
+}
+.last{
+    margin-top: -59px;
+}
+.E-mailAddress{
+    color: rgb(22 18 119 / 84%);
+    font-weight: 600;
+    font-family: system-ui;
+    padding-left: 57px;
+}
+.inputE-mail{
+    color:black;
+    width: 300px;
+    height: 25px;
+    border: 2px solid  #CBB4B4;
+    border-radius: 5px;
+
+}
+.inputemail1{
+    padding-left: 56px;
+    padding-top: 6px;
+
+}
+.email{
+    padding-top: 20px;
+}
+.PhoneNumber{
+    color: rgb(22 18 119 / 84%);
+    font-weight: 600;
+    font-family: system-ui;
+    padding-left: 430px;
+}
+.inputnumber{
+    color:black;
+    width: 300px;
+    height: 25px;
+    border: 2px solid #CBB4B4;
+    border-radius: 5px;
+}
+.inputnumber1{
+    padding-left: 430px;
+    padding-top: 6px;
+}
+.phone{
+    margin-top: -75px;
+}
+.password{
+    color: rgb(22 18 119 / 84%);
+    font-weight: 600;
+    font-family: system-ui;
+    padding-left: 57px;
+}
+.inputpassword{
+    color:black;
+    width: 300px;
+    height: 25px;
+    border: 2px solid  #CBB4B4;
+    border-radius: 5px;
+}
+.inputpassword1{
+    padding-left: 56px;
+    padding-top: 6px;
+}
+.ConfirmPassword{
+    color: rgb(22 18 119 / 84%);
+    font-weight: 600;
+    font-family: system-ui;
+    padding-left: 430px;
+}
+.inputconfirm{
+    color: black;
+    width: 300px;
+    height: 25px;
+    border: 2px solid  #CBB4B4;
+    border-radius: 5px;
+}
+.inputconfirm1{
+    padding-left: 430px;
+    padding-top: 6px;
+}
+.confirm{
+     margin-top: -75px;
+
+}
+.iwantto{
+    width: 20px;
+    height: 16px;
+    border-radius: 6px;
+    border: 2px solid #CBB4B4;
+    margin-left: 58px;
+}
+.yes{
+    color: #8F8F8F;
+    font-family: system-ui;
+    padding-left: 4px;
+    font-weight: 400;
+}
+.yes1{
+    margin-top: -25px;
+    padding-left: 80px;
+
+}
+.inputcb{
+    padding-top: 14px;
+}
+.iagree{
+    width: 20px;
+    height: 16px;
+    border-radius: 6px;
+    border: 2px solid #CBB4B4;
+    margin-left: 58px;
+}
+.ig{
+    color: #8F8F8F;
+    font-family: system-ui;
+    font-weight: 400;
+}
+.terms{
+    color: rgb(22 18 119 / 84%);
+    font-family: system-ui;
+    font-weight: 600;
+}
+.ig1{
+    margin-top: -24px;
+    padding-left: 87px;
+}
+.inputcb1{
+    padding-top: 12px;
+}
+.createamount{
+    padding: 10px 40px;
+    font-family: sans-serif;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    background: #253D90;
+    border: 2px;
+    font-size: 12px;
+
+}
+.createbtn{
+    padding-left: 59px;
+    padding-top: 25px;
+}
+.already{
+    padding-left: 63px;
+    font-family: sans-serif;
+    font-size: 11px;
+    padding-top: 11px;
+
+}
+.log{
+    color: #253D90;
+    padding-left: 3px;
+    font-weight: bold;
+}

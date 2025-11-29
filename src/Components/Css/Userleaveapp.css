@@ -1,0 +1,295 @@
+.usernav{
+    height: 60px;
+    width: 1273px;
+    background: white;
+}
+.appkrishlogo{
+    width: 100px;
+    padding-left: 40px;
+    height: 43px;
+    padding-top: 8px;
+}
+.navlinks{
+    padding-left: 300px;
+    margin-top: -44px;
+
+}
+ul li{
+    float: left;
+    list-style-type: none;
+    font-family: sans-serif;
+}
+.requests{
+    padding-left: 55px;
+    color:black;
+    text-decoration-line: none;
+}
+.dboard{
+    color:black;
+    text-decoration-line: none;
+}
+.payroll{
+    padding-left:55px;
+    color:black;
+    text-decoration-line: none;
+}
+.company{
+    padding-left: 55px;
+    color:black;
+    text-decoration-line: none;
+}
+.extras{
+    padding-left: 55px;
+    color:black;
+    text-decoration-line: none;
+}
+.userbell{
+    background-color: #253D90;
+    border-radius: 50%;
+    color: white;
+    width: 16px;
+    height: 15px;
+    padding: 7px 7px;
+}
+.userenvelope{
+    background-color:green;
+    border-radius: 50%;
+    color: white;
+    width: 16px;
+    height: 15px;
+    padding: 7px 7px;
+}
+.userdp1{
+    width: 30px;
+    height: 29px;
+    border-radius: 50%;
+    background-color: rgba(255, 192, 0, 0.933);
+}
+.usericon3{
+    display: flex;
+    margin-top: -52px;
+    padding-left: 200px;
+    column-gap: 21px;
+}
+.userbg{
+    background-color: #E3EDF9;
+    width: 1272px;
+    height: 516px;
+}
+.userbg1{
+    width: 1155px;
+    height: 460px;
+    background-color: white;
+}
+.userbg11{
+    padding-left: 45px;
+    padding-top: 30px;
+}
+.leaveapplication{
+    font-family: sans-serif;
+    padding-left: 7px;
+}
+.fabo{
+    padding-left: 35px;
+}
+.falevapp{
+    padding-top: 25px;
+    font-size: 14px;    
+}
+.annual{
+    padding-top: 18px;
+    padding-left: 55px;
+    font-size: smaller;
+    font-family: sans-serif;
+    width: 138px;
+    height: 73px;
+    background-color: #253D90;
+    color: white;
+    border-radius: 6px;
+
+}
+.annual1{
+    padding-left: 45px;
+}
+.annualapply{
+    font-size: 12px;
+    font-family: sans-serif;
+    padding: 7px 20px;
+    color: white;
+    background: orange;
+    border: none;
+    border-radius: 15px;
+}
+.applybtn{
+    margin-top: -59px;
+    padding-left: 61px;
+}
+.sick{
+    padding-top: 18px;
+    padding-left: 65px;
+    font-size: smaller;
+    font-family: sans-serif;
+    width: 133px;
+    height: 73px;
+    background-color: #253D90;
+    color: white;
+    border-radius: 6px;
+}
+.sick1{
+    padding-left: 325px;
+    margin-top: -87px;
+}
+.sickapply{
+    font-size: 12px;
+    font-family: sans-serif;
+    padding: 7px 20px;
+    color: white;
+    background: orange;
+    border: none;
+    border-radius: 15px;
+
+}
+.sapplybtn{
+    margin-top: -59px;
+    padding-left: 61px;
+
+}
+.maternity{
+    padding-top: 18px;
+    padding-left: 55px;
+    font-size: smaller;
+    font-family: sans-serif;
+    width: 138px;
+    height: 73px;
+    background-color: #253D90;
+    color: white;
+    border-radius: 6px;
+
+}
+.maternity1{
+    padding-left: 610px;
+    margin-top: -87px;
+}
+.maternityapply{
+    font-size: 12px;
+    font-family: sans-serif;
+    padding: 7px 20px;
+    color: white;
+    background: orange;
+    border: none;
+    border-radius: 15px;
+
+}
+.mapplybtn{
+    margin-top: -59px;
+    padding-left: 68px;
+
+}
+.user-leavehistory{
+    font-family: sans-serif;
+    font-size: 14px;
+    padding-left: 54px;
+    padding-top: 30px;
+    font-weight: 600;
+}
+.user-exportbtn{
+    color: white;
+    padding: 9px 30px;
+    font-size: 9px;
+    font-family: sans-serif;
+    font-weight: bold;
+    border: none;
+    background: #3F861E;
+    border-radius: 4px;
+}
+.user-ebtn{
+    margin-top: -38px;
+    padding-left: 1000px;
+}
+/* .main-table{
+    width: 93%;
+    padding-top: 10px;
+    padding-left: 0px;
+    background: #E3EDF9;
+    border: none;
+    height: 39px;
+    margin-top: 11px;
+    margin-left: 28px;
+    border-radius: 4px;
+}
+.header{
+    font-family: sans-serif;
+    font-size: 11px;
+
+} */
+/* tr:nth-child(odd) {
+    background-color: white;
+} */
+/* .bodye{
+
+} */
+
+
+
+
+.main-table {
+  width: 90%;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  background-color: white;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-left: 50px;
+  margin-top: 10px;
+}
+
+.header th {
+  background-color: #e9f0fb;
+  color: #1a1a1a;
+  text-align: left;
+  padding: 14px 40px;
+  border-bottom: 1px solid #cdd6e1;
+  font-weight: 600;
+}
+
+.bodye td {
+  padding: 14px 30px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #333;
+}
+
+        /* .bodye tr:nth-child(odd) {
+            border:2px solid blue;
+        } */
+
+.bodye tr:hover {
+    border:2px solid blue;
+
+}
+
+.bodye select {
+  padding: 6px 12px;
+  background-color: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  appearance: none;
+  text-align: center;
+  width: 100px;
+  /* background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='14'%20height='14'%20viewBox='0%200%2014%2014'%3E%3Cpath%20fill='white'%20d='M7%209.5l5-5H2z'/%3E%3C/svg%3E"); */
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 10px;
+}
+
+.bodye select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(30, 64, 175, 0.4);
+}
+
+

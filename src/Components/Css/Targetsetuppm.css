@@ -1,0 +1,241 @@
+.admin-targetsetuppm1{
+    width: 870px;
+    background-color: white;   
+    height: 380px;
+    border: 1px solid;
+    border: none;
+    border-radius: 7px;
+}
+.admin-targetsetuppm{
+    padding-left: 275px;
+    padding-top: 10px;
+    /* margin-top: -10px; */
+}
+.admin-pmid{
+    font-size: 13px;
+    font-family: sans-serif;
+    padding-left: 25px;
+    color: #646464;
+}
+.admin-pmid1{
+    background-color: #E3EDF9;
+    border: none;
+    width: 80px;
+    height: 21px;
+    border-radius: 5px;
+     font-family: sans-serif;
+}
+.admin-pmid1:hover{
+    border: 2px solid #253D90;
+}
+.admin-pmid2{
+    padding-left: 25px;
+    padding-top: 5px;
+}
+.admin-pmid3{
+    padding-top: 15px;
+}
+.admin-pmname{
+    font-size: 13px;
+    font-family: sans-serif;
+    padding-left: 25px;
+    color: #646464;
+}
+.admin-pmname1{
+    background-color: #E3EDF9;
+    border: none;
+    width: 200px;
+    height: 21px;
+    border-radius: 5px;
+     font-family: sans-serif;
+}
+.admin-pmname1:hover{
+    border: 2px solid #253D90;
+}
+.admin-pmname2{
+    padding-left: 25px;
+    padding-top: 5px;
+}
+.admin-pmname3{
+    padding-left: 150px;
+    margin-top: -46px;
+
+}
+.admin-pmtitle{
+    font-size: 13px;
+    font-family: sans-serif;
+    padding-left: 25px;
+    color: #646464;
+}
+.admin-pmtitle1{
+    background-color: #E3EDF9;
+    border: none;
+    width: 320px;
+    height: 21px;
+    border-radius: 5px;
+    font-family: sans-serif;
+}
+.admin-pmtitle1:hover{
+    border: 2px solid #253D90;
+}
+.admin-pmtitle2{
+    padding-left: 25px;
+    padding-top: 5px;
+}
+.admin-pmtitle3{
+    padding-left: 430px;
+    margin-top: -46px;
+
+}
+.admin-pmkpiweight{
+    font-size: 13px;
+    font-family: sans-serif;
+    padding-left: 25px;
+    color: #646464;
+
+}
+.admin-pmkpiweight1{
+    background-color: #E3EDF9;
+    border: none;
+    width: 350px;
+    height: 21px;
+    border-radius: 5px;
+    font-family: sans-serif;
+
+}
+.admin-pmkpiweight1:hover{
+    border: 2px solid #253D90;
+}
+.admin-pmkpiweight2{
+    padding-left: 25px;
+    padding-top: 5px;
+}
+.admin-pmkpiweight3{
+    padding-top: 15px ;
+
+}
+.admin-pmemploye{
+    font-size: 13px;
+    font-family: sans-serif;
+    padding-left: 25px;
+    color: #646464;
+}
+.admin-pmemploye1{
+    background-color: #E3EDF9;
+    border: none;
+    width: 320px;
+    height: 23px;
+    border-radius: 5px;
+    font-family: sans-serif;
+}
+.admin-pmemploye1:hover{
+    border: 2px solid #253D90;
+}
+.admin-pmemploye2{
+    padding-left: 25px;
+    padding-top: 5px;
+
+}
+.admin-pmemploye3{
+    padding-left: 430px;
+    margin-top: -46px;
+}
+.admin-pmdescription{
+    font-size: 13px;
+    font-family: sans-serif;
+    padding-left: 25px;
+    color: #646464;
+}
+.admin-pmdescription1{
+    background-color: #E3EDF9;
+    border: none;
+    width: 750px;
+    height:40px;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.admin-pmdescription1:hover{
+    border: 2px solid #253D90;
+}
+.admin-pmdescription2{
+    padding-left: 25px;
+    padding-top: 5px;
+}
+.admin-pmdescription3{
+    padding-top: 10px;
+}
+.admin-pmsd{
+    font-size: 13px;
+    font-family: sans-serif;
+    padding-left: 25px;
+    color: #646464;
+}
+.admin-pmsd1{
+    background-color: #E3EDF9;
+    border: none;
+    width: 350px;
+    height:22px;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.admin-pmsd1:hover{
+    border: 2px solid #253D90;
+}
+.admin-pmsd2{
+    padding-left: 25px;
+    padding-top: 5px;
+}
+.admin-pmsd3{
+
+    padding-top: 10px;
+}
+.admin-pmed{
+    font-size: 13px;
+    font-family: sans-serif;
+    padding-left: 25px;
+    color: #646464;
+}
+.admin-pmed1{
+    background-color: #E3EDF9;
+    border: none;
+    width: 320px;
+    height:22px;
+    border-radius: 5px; 
+    font-family: sans-serif;
+}
+.admin-pmed1:hover{
+    border: 2px solid #253D90;
+}
+.admin-pmed2{
+    padding-left: 25px;
+    padding-top: 5px;
+}
+.admin-pmed3{
+    padding-left: 430px;
+    margin-top: -45px;
+
+}
+.admin-pmsubmit{
+    padding:10px 80px;
+    font-family: sans-serif;
+    background-color: #3F861E;
+    color: white;
+    border: none;
+    border-radius: 7px;
+}
+.admin-pmsubmit1{
+    padding-left: 25px;
+    padding-top: 30px;
+}
+.admin-pmaddmore{
+    padding:10px 50px;
+    font-family: sans-serif;
+    background-color: white;
+    border: 2px solid #CFA308;
+    color:#CFA308;
+    border-radius: 7px;
+}
+.admin-pmaddmore1{
+    padding-left: 250px;
+    margin-top: -36px;
+}

@@ -1,0 +1,196 @@
+.user-login{
+    width: 550px;
+    height: 100vh;
+    background-color: white;
+    /* background-color: antiquewhite; */
+
+}
+.userkrislogo{
+    width: 130px;
+    padding-left: 25px;
+    padding-top: 40px;
+}
+.login{
+    color: #253D90;
+    padding-left: 40px;
+    font-family: sans-serif;
+    font-size: 30px;
+    padding-top: 40px;
+}
+.logtour{
+    font-family: sans-serif;
+    color: #969696;
+    padding-left: 41px;
+}
+.useremail{
+    color: #253D90;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding-left: 41px;
+}
+.userinputemail{
+    width: 340px;
+    height: 25px;
+    border: 2px solid #CBB4B4;
+    border-radius: 5px;
+}
+.userinputemail1{
+    padding-left: 40px;
+    padding-top: 8px;
+}
+.useremailaddress{
+    padding-top: 16px;
+}
+.userpassword{
+    color: #253D90;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding-left: 41px;
+
+}
+.userinputpass{
+    width: 340px;
+    height: 25px;
+    border: 2px solid #CBB4B4;
+    border-radius: 5px;
+}
+.userinputpass1{
+    padding-left: 40px;
+    padding-top: 8px;
+}
+.mecb{
+    margin-left: 40px;
+    width: 19px;
+    border: 2px solid#CBB4B4;
+}
+.remember{
+    color: #8F8F8F;
+    font-family: sans-serif;
+    font-size: 12px;
+}
+.remember1{
+    margin-top: -20px;
+    padding-left: 64px;
+}
+.reset{
+    font-weight: 600;
+    font-size: 12px;
+    color: #253D90;
+    font-family: sans-serif;
+    margin-top: -15px;
+}
+.resetpass{
+    padding-left: 290px;
+}
+.inbtn{
+    width: 353px;
+    height: 37px;
+    font-size: smaller;
+    color: white;
+    background: #253D90;
+    border: none;
+    border-radius: 5px;
+    border: 2px solid;
+
+}
+.inbtn1{
+    padding-left: 37px;
+}
+.donthave{
+    color: #8F8F8F;
+    font-family: sans-serif;
+    font-size: 11px;
+}
+.join{
+    color: #253D90;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+.dontanacc{
+    padding-left: 88px;
+    padding-top: 10px;
+}
+/* .resumeimg{
+    background-image: url("../../assets/americanresume.png");
+    display: flex;
+
+
+    
+}
+.resumeimg1{
+    width: 600px;
+    height: 100vh;
+    margin-top: -100px;
+    
+
+
+
+} */
+
+.resimg {
+    background: url("../../assets/americanresume.png") no-repeat center center;
+    height: 100vh;
+    width: 720px;
+    background-size: cover;
+    margin-top: -534px;
+    margin-left: 550px;
+    /* background-size: contain */
+    
+}
+
+.resimg1{
+    background-color:  rgba(59, 54, 186, 0.84);
+    width:720px;
+    height: 100vh;
+}
+.all{
+    font-weight: 600;
+    font-family: sans-serif;
+    font-size: xx-large;
+    padding-left: 42px;
+    padding-top: 395px;
+    color: white;
+}
+.hroperation{
+    color: #ffc20e;
+    padding-left: 10px;
+}
+.thecomfort{
+    font-weight: 600;
+    font-family: sans-serif;
+    font-size: xx-large;
+    padding-left: 42px;
+    color: white;
+    margin-top: -12px;
+}
+.line1{
+    width: 55px;
+    height: 11px;
+    color: white;
+    background-color: white;
+    border-radius: 6px;
+}
+.line2{
+    width: 74px;
+    height: 5px;
+    color: white;
+    background-color: white;
+    border-radius: 6px;
+
+}
+.line3{
+    width: 74px;
+    height: 5px;
+    color: white;
+    background-color: white;
+    border-radius: 6px;
+
+}
+
+
+    
+
+
+
